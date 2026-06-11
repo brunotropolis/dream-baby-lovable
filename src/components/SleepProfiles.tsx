@@ -1,3 +1,5 @@
+import CheckPill from "./CheckPill";
+
 const benefits = [
   <>
     Descobrir o <b>perfil de sono do seu bebê</b> através de um quiz rápido
@@ -20,7 +22,7 @@ export default function SleepProfiles() {
         <img
           src="/images/DREAM-BABY-linha-visual-0ut25-1.png"
           alt="Perfis de sono do Método Dream Baby"
-          className="mx-auto w-full max-w-2xl"
+          className="mx-auto w-full max-w-md"
           loading="lazy"
         />
         <p className="mt-8 text-xl text-white md:text-2xl">
@@ -31,12 +33,9 @@ export default function SleepProfiles() {
         <h2 className="mt-10 text-3xl text-pink-soft md:text-4xl">
           <strong>No Dream Baby, você vai:</strong>
         </h2>
-        <ul className="mx-auto mt-8 max-w-xl space-y-4 rounded-2xl bg-white p-6 text-left md:p-8">
+        <ul className="mx-auto mt-8 max-w-xl space-y-3">
           {benefits.map((b, i) => (
-            <li key={i} className="flex items-start gap-3 text-lg text-black">
-              <span className="mt-0.5 text-cta-green">✔</span>
-              <span>{b}</span>
-            </li>
+            <CheckPill key={i}>{b}</CheckPill>
           ))}
         </ul>
         <p className="mt-10 text-xl md:text-2xl">

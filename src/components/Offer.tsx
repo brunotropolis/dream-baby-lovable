@@ -1,14 +1,15 @@
+import CheckPill from "./CheckPill";
 import { CHECKOUT_URL } from "../lib/constants";
 
 const includes = [
-  "acesso imediato ao método",
-  "quiz identificar o perfil do seu bebê",
-  "acompanhamento individual",
-  "1 ano de acesso",
-  "07 dias de garantia",
-  "🎁 E-book Saltos de Desenvolvimento e Picos de Crescimento",
-  "🎁 E-book Atividades para Estimular e Gastar Energia",
-  "🎁 Mini Curso A Rotina do Bebê",
+  { text: "acesso imediato ao método", icon: "check" as const },
+  { text: "quiz identificar o perfil do seu bebê", icon: "check" as const },
+  { text: "acompanhamento individual", icon: "check" as const },
+  { text: "1 ano de acesso", icon: "check" as const },
+  { text: "07 dias de garantia", icon: "check" as const },
+  { text: "E-book Saltos de Desenvolvimento e Picos de Crescimento", icon: "gift" as const },
+  { text: "E-book Atividades para Estimular e Gastar Energia", icon: "gift" as const },
+  { text: "Mini Curso A Rotina do Bebê", icon: "gift" as const },
 ];
 
 export default function Offer() {
@@ -17,44 +18,41 @@ export default function Offer() {
       <div className="mx-auto grid max-w-5xl items-center gap-10 md:grid-cols-2">
         <img
           src="/images/METODO-EXCLUSIVO.png"
-          alt="Método exclusivo Dream Baby"
-          className="w-full"
+          alt="Método exclusivo Dream Baby — Dayane dos Anjos"
+          className="mx-auto w-full max-w-sm"
           loading="lazy"
         />
-        <div className="text-center md:text-left">
+        <div className="text-center">
           <p className="text-lg text-beige">tudo que você vai receber:</p>
-          <ul className="mt-4 space-y-2 text-left">
+          <ul className="mx-auto mt-4 max-w-md space-y-3">
             {includes.map((item) => (
-              <li key={item} className="flex items-start gap-2 text-white">
-                <span className="mt-0.5 text-cta-green">✔</span>
-                <span>{item}</span>
-              </li>
+              <CheckPill key={item.text} icon={item.icon}>
+                {item.text}
+              </CheckPill>
             ))}
           </ul>
-          <div className="mt-8 rounded-3xl bg-cream p-6 text-center md:p-8">
-            <p className="text-lg text-navy">em até</p>
-            <p className="font-heading text-4xl font-semibold text-navy md:text-5xl">
-              12x R$ 20,25
-            </p>
-            <p className="mt-1 text-lg text-navy">ou à vista por R$ 197</p>
-            <a
-              href={CHECKOUT_URL}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="mt-6 block rounded-full bg-gradient-to-r from-cta-green to-emerald-500 px-6 py-4 font-button text-lg font-bold text-white shadow-lg transition hover:scale-[1.02]"
-            >
-              CLIQUE AQUI E GARANTA SEU DREAM BABY
-            </a>
-          </div>
+          <p className="mt-6 text-lg text-beige">em até</p>
+          <p className="mt-2 inline-block rounded-[5px] bg-[#F4E391] px-10 py-3 font-heading text-4xl font-semibold text-navy md:text-5xl">
+            12x R$ 20,25
+          </p>
+          <p className="mt-3 text-lg text-beige">ou à vista por R$ 197</p>
+          <a
+            href={CHECKOUT_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="mx-auto mt-6 block max-w-sm rounded-[30px] bg-gradient-to-r from-cta-green to-[#4BBE62] px-8 py-5 font-button text-lg font-bold uppercase leading-snug text-white shadow-lg transition hover:scale-[1.02]"
+          >
+            Clique aqui e garanta seu Dream Baby
+          </a>
           <img
             src="/images/724f6f_d5b71e63b4bb4d3c8747f79979c383a6mv2.avif"
-            alt="Formas de pagamento aceitas"
-            className="mx-auto mt-6 w-full max-w-xs"
+            alt="Pagamento via PIX e Cartão de Crédito"
+            className="mx-auto mt-6 w-full max-w-[220px]"
             loading="lazy"
           />
           <div className="mt-4 flex items-center justify-center gap-6 text-sm text-[#EFEFEF]">
             <span>🔒 Compra 100% segura</span>
-            <span>⚡ Acesso imediato</span>
+            <span>✅ Acesso imediato</span>
           </div>
         </div>
       </div>

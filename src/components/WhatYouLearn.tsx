@@ -1,3 +1,5 @@
+import CheckPill from "./CheckPill";
+
 const topics = [
   "Como ensinar seu bebê a dormir no berço, sem choro",
   "Como organizar sonecas e a noite de sono",
@@ -13,17 +15,14 @@ export default function WhatYouLearn() {
       <div className="mx-auto grid max-w-5xl items-center gap-10 md:grid-cols-2">
         <img
           src="/images/DREAM-BABY-linha-visual-0ut25-4-1.png"
-          alt="O que você vai aprender no Dream Baby"
-          className="w-full"
+          alt="Fazendo parte do Dream Baby você vai descobrir"
+          className="mx-auto w-full max-w-sm"
           loading="lazy"
         />
         <div>
-          <ul className="space-y-4 rounded-2xl bg-white p-6 md:p-8">
+          <ul className="space-y-3">
             {topics.map((t) => (
-              <li key={t} className="flex items-start gap-3 text-lg text-black">
-                <span className="mt-0.5 text-cta-green">✔</span>
-                <span>{t}</span>
-              </li>
+              <CheckPill key={t}>{t}</CheckPill>
             ))}
           </ul>
           <p className="mt-6 text-xl text-white">

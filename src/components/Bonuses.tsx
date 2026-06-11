@@ -1,3 +1,5 @@
+import SectionDivider from "./SectionDivider";
+
 const bonuses = [
   { name: "E-book Saltos de Desenvolvimento e Picos de Crescimento", price: "R$ 59" },
   { name: "E-book Atividades para Estimular e Gastar Energia", price: "R$ 59" },
@@ -6,15 +8,10 @@ const bonuses = [
 
 export default function Bonuses() {
   return (
-    <section className="bg-teal px-4 py-12 md:py-16">
-      <div className="mx-auto max-w-3xl text-center">
-        <img
-          src="/images/Setinha.png"
-          alt=""
-          className="mx-auto mb-6 w-12"
-          aria-hidden="true"
-        />
-        <div className="rounded-3xl bg-white p-6 md:p-10">
+    <section className="bg-teal px-4 pb-12 md:pb-16">
+      <SectionDivider />
+      <div className="mx-auto max-w-2xl pt-14 text-center">
+        <div className="rounded-xl bg-white p-6 shadow-lg md:p-10">
           <h2 className="text-2xl md:text-3xl">
             Ao entrar no Dream Baby, você recebe{" "}
             <strong>bônus exclusivos:</strong>

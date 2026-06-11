@@ -15,7 +15,7 @@ export default function Hero() {
   return (
     <section className="bg-navy px-4 py-12 md:py-16">
       <div className="mx-auto max-w-4xl text-center">
-        <h1 className="font-heading text-3xl font-semibold leading-tight text-pink-pale md:text-5xl">
+        <h1 className="mx-auto max-w-2xl font-heading text-3xl font-semibold leading-tight text-pink-pale md:text-5xl">
           como ensinar seu bebê a dormir sozinho no berço e sem deixar
           chorando.
         </h1>
@@ -27,7 +27,7 @@ export default function Hero() {
           Um passo a passo que respeita o ritmo do seu bebê e te devolve um
           sono de qualidade para toda família
         </p>
-        <div className="mx-auto mt-8 max-w-3xl">
+        <div className="mx-auto mt-8 max-w-3xl overflow-hidden rounded-xl border border-pink-pale/40">
           <vturb-smartplayer
             id="vid-67a1e1cbae40d3b52e9a7c16"
             style={{ display: "block", margin: "0 auto", width: "100%" }}

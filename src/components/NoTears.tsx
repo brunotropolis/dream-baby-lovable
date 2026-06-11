@@ -19,7 +19,7 @@ export default function NoTears() {
               <strong>NÃO</strong> tem técnicas mirabolantes..
             </p>
           </div>
-          <p className="mt-6 text-lg md:text-xl">
+          <p className="mt-6 bg-navy p-5 text-lg text-white md:text-xl">
             É um caminho simples e eficaz, pensado por quem já ajudou{" "}
             <strong>mais de 10 mil mamães,</strong> tudo com leveza, respeito e
             carinho.

@@ -1,3 +1,5 @@
+import CheckPill from "./CheckPill";
+
 const perks = [
   "Você decide quando iniciar o acompanhamento",
   "Atendimento individualizado e humanizado!",
@@ -11,8 +13,8 @@ export default function WhatsAppSupport() {
       <div className="mx-auto grid max-w-5xl items-center gap-10 md:grid-cols-2">
         <img
           src="/images/2026-06-DREAM-BABY-linha-visual-0ut25-1.png"
-          alt="Acompanhamento no WhatsApp do Dream Baby"
-          className="w-full"
+          alt="Você não estará sozinha — acompanhamento no WhatsApp"
+          className="mx-auto w-full max-w-sm"
           loading="lazy"
         />
         <div>
@@ -20,15 +22,14 @@ export default function WhatsAppSupport() {
             Além de ter acesso ao método prático que pode fazer seu bebê dormir
             no berço em até 5 dias, você recebe um super bônus exclusivo:
           </p>
-          <p className="mt-4 text-xl font-bold text-navy md:text-2xl">
+          <p className="mt-5 inline-block rounded-lg bg-teal px-5 py-3 text-lg font-bold text-white md:text-xl">
             30 dias de acompanhamento no WhatsApp!
           </p>
-          <ul className="mt-6 space-y-3">
+          <ul className="mt-5 max-w-md space-y-3">
             {perks.map((p) => (
-              <li key={p} className="flex items-start gap-3 text-lg text-black">
-                <span className="mt-0.5 text-cta-green">✔</span>
-                <span>{p}</span>
-              </li>
+              <CheckPill key={p} variant="navy">
+                {p}
+              </CheckPill>
             ))}
           </ul>
           <p className="mt-6 text-lg md:text-xl">
