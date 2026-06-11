@@ -40,7 +40,8 @@ export default function Offer() {
             href={CHECKOUT_URL}
             target="_blank"
             rel="noopener noreferrer"
-            className="mx-auto mt-6 block max-w-sm rounded-[30px] bg-gradient-to-r from-cta-green to-[#4BBE62] px-8 py-5 font-button text-lg font-bold uppercase leading-snug text-white shadow-lg transition hover:scale-[1.02]"
+            style={{ background: "linear-gradient(247deg, #24C73A 0%, #4BBE62 100%)" }}
+            className="mx-auto mt-6 block max-w-sm rounded-[30px] px-8 py-5 font-button text-lg font-bold uppercase leading-snug text-white shadow-lg transition hover:scale-[1.02]"
           >
             Clique aqui e garanta seu Dream Baby
           </a>
