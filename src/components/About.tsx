@@ -1,6 +1,6 @@
 const stats = [
   {
-    value: "+21.000",
+    value: "+30.000",
     label: "alunas",
     icon: (
       <svg viewBox="0 0 24 24" fill="currentColor" className="h-8 w-8">
